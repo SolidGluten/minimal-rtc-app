@@ -8,7 +8,7 @@ export default function Button({
   return (
     <button
       onClick={onClick}
-      className="px-4 py-2 bg-black rounded-full text-white font-semibold hover:bg-gray-800 transition"
+      className="px-2 py-1 bg-black rounded-lg text-white font-semibold hover:bg-gray-800 transition"
     >
       {children}
     </button>
